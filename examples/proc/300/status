@@ -1,0 +1,14 @@
+Name:	nginx
+Umask:	0022
+State:	S (sleeping)
+Tgid:	300
+Ngid:	0
+Pid:	300
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	64
+Threads:	1
+VmSize:	   86016 kB
+VmRSS:	    6144 kB

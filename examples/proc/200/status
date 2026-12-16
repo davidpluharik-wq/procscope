@@ -1,0 +1,14 @@
+Name:	sshd
+Umask:	0022
+State:	S (sleeping)
+Tgid:	200
+Ngid:	0
+Pid:	200
+PPid:	100
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	64
+Threads:	1
+VmSize:	   65536 kB
+VmRSS:	    4096 kB

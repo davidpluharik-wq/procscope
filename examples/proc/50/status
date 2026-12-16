@@ -1,0 +1,14 @@
+Name:	dnsmasq
+Umask:	0022
+State:	S (sleeping)
+Tgid:	50
+Ngid:	0
+Pid:	50
+PPid:	1
+TracerPid:	0
+Uid:	101	101	101	101
+Gid:	101	101	101	101
+FDSize:	64
+Threads:	1
+VmSize:	   51200 kB
+VmRSS:	    3072 kB

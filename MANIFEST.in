@@ -1,0 +1,21 @@
+include LICENSE
+include README.md
+include CHANGELOG.md
+# List example files explicitly: a recursive include would follow the demo
+# tree's symlink-to-directory entries (such as cwd -> /) during packaging.
+include examples/proc/net/tcp
+include examples/proc/net/tcp6
+include examples/proc/net/udp
+include examples/proc/net/udp6
+include examples/proc/net/unix
+include examples/proc/*/stat
+include examples/proc/*/status
+include examples/proc/*/comm
+include examples/proc/*/cmdline
+include examples/proc/*/cgroup
+include examples/proc/*/exe
+include examples/proc/*/cwd
+include examples/proc/*/fd/*
+recursive-include tests *.py
+recursive-include scripts *.py
+recursive-include tools *.py
