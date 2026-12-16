@@ -1,5 +1,7 @@
 # procscope
 
+[![CI](https://github.com/davidpluharik-wq/procscope/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/davidpluharik-wq/procscope/actions/workflows/ci.yml)
+
 Read-only Linux process-tree explorer with cgroup grouping, file descriptor
 listing, socket attribution and deterministic text or JSON snapshots.
 
