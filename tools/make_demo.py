@@ -63,7 +63,7 @@ PROCESSES: List[Dict[str, Any]] = [
         "cgroup": "/",
         "exe": None,
         "cwd": None,
-        "fds": [],
+        "fds": None,
     },
     {
         "pid": 50,

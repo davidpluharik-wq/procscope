@@ -87,7 +87,6 @@ class DemoTreeTests(unittest.TestCase):
                 "100",
                 "100/fd",
                 "2",
-                "2/fd",
                 "200",
                 "200/fd",
                 "300",

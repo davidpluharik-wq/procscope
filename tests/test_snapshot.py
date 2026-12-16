@@ -217,7 +217,7 @@ class ExampleSnapshotTests(unittest.TestCase):
         self.assertIsNone(kthreadd["vsize_kb"])
         self.assertIsNone(kthreadd["exe"])
         self.assertIsNone(kthreadd["cwd"])
-        self.assertEqual(kthreadd["fd_count"], 0)
+        self.assertIsNone(kthreadd["fd_count"])
         self.assertEqual(kthreadd["cgroup"], "/")
         kworker = processes[500]
         self.assertEqual(kworker["command"], "[kworker/0:0]")
